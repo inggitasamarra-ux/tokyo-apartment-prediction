@@ -7,3 +7,4 @@ scipy==1.13.1
 gdown==5.2.0
 matplotlib==3.9.4
 seaborn==0.13.2
+pyarrow==17.0.0
